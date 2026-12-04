@@ -38,14 +38,21 @@ def _(pd):
 
 
 @app.cell
-def _(df):
-    # Check that the data loaded
-    df.shape
+def _():
+    # Display the group title and contributor names
+    import marimo as _mo
+
+    _mo.md("""
+    # Group 8 · Seoul’s shared bikes Dashboard
+
+    **Contributors:** Humphrey Chiranda, [Member 2 full name], [Member 3 full name]
+    """)
 
 
 @app.cell
-def _():
-    return
+def _(df):
+    # Check that the data loaded
+    df.shape
 
 
 @app.cell
